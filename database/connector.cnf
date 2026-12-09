@@ -3,4 +3,4 @@ user=root
 host=localhost
 database=flightdelays_reduced
 raise_on_warnings=True
-port=3306
+port=3309
